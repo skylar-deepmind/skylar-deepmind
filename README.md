@@ -1,6 +1,6 @@
-# Hi, I’m Skylar Fu
+<h1 align="center">Hi, I’m Skylar Fu</h1>
 
-I design and build apps with AI. I like to prototype a few ways to do the same thing, then see which one asks the least of the person using it.
+<p align="center"><strong><em>“Simplicity is not the absence of complexity.”</em></strong> &nbsp; — &nbsp;Jony&nbsp;Ive</p>
 
 ### What I’m building
 
