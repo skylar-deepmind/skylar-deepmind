@@ -1,0 +1,31 @@
+name: Refresh profile activity
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "27 2 * * *"
+
+permissions:
+  contents: write
+
+concurrency: profile-activity
+
+jobs:
+  refresh:
+    if: github.repository == 'skylar-deepmind/skylar-deepmind' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw activity for public projects
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/activity.py
+      - name: Save changed charts
+        run: |
+          git add assets/activity.svg assets/activity-dark.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh public project activity"
+          git push origin HEAD:main

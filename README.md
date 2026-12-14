@@ -1,47 +1,20 @@
-# Hi, I'm skylar-deepmind 👋
+# Hi, I’m Skylar Fu
 
-Welcome to my corner of GitHub!
+I design and build apps with AI. I like to prototype a few ways to do the same thing, then see which one asks the least of the person using it.
 
-I'm a student learning and practicing **web development**, with a focus on turning ideas into things people can actually use.
+### What I’m building
 
-To me, code is more than a way to implement features or solve technical problems. It is also a medium for expressing ideas, shaping designs, and transforming imagination into real experiences.
+<img src="./assets/book.svg" width="22" align="middle" alt=""> &nbsp;**[LexiCue](https://github.com/skylar-deepmind/LexiCue)** &nbsp;·&nbsp; [Try it online](https://skylar-deepmind.github.io/LexiCue/experience/)<br>Look up an English word as you read and save it with its original sentence.
 
-I hope to keep learning through building and create thoughtful tools that can be useful to more people.
+<img src="./assets/cat.svg" width="22" align="middle" alt=""> &nbsp;**[FullTake](https://github.com/skylar-deepmind/FullTake-review)** &nbsp;·&nbsp; [App Store](https://apps.apple.com/us/app/fulltake/id6842411948)<br>Photograph a meal on your iPhone. After you eat, slide to the cat that matches how full you feel.
 
-## 🚧 Currently Building
+<img src="./assets/audio.svg" width="22" align="middle" alt=""> &nbsp;**[Sonique](https://github.com/skylar-deepmind/Sonique)**<br>Change listening modes on your Sony LinkBuds Clip from the Mac menu bar, without reaching for your phone.
 
-### [Naoii](https://github.com/skylar-deepmind/Naoii)
-
-My current project and learning playground—where I experiment, iterate, and turn ideas into working features.
-
-## 🌱 What I'm Exploring
-
-* Building practical and thoughtful web applications
-* Turning early ideas into clear and usable products
-* Learning through experimentation and real-world projects
-* Exploring the connection between technology, design, and people
-* Creating tools that make something easier, better, or more enjoyable
-
-## 🎧 Beyond Code
-
-When I'm away from the keyboard, I enjoy:
-
-* Listening to music
-* Learning about economics and history
-* Reading books across different subjects and genres
-
----
-
-> “Write code. Shape ideas. Build something useful.”
-
-Thanks for stopping by. Feel free to explore my work and follow along as I continue learning and building.
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="./profile-summary-card-output/github/0-profile-details.svg" alt="GitHub profile details" width="100%" />
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+  <img src="./assets/activity.svg" width="100%" alt="Daily commits to my public projects over the last 28 complete days, grouped by repository.">
+</picture>
 </p>
 
-<p align="center">
-  <img src="./profile-summary-card-output/github/3-stats.svg" alt="GitHub stats" width="49%" />
-</p>
+Outside of code, I listen to music and read about economics and history.
