@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="220" role="img">
-<title>Nov 22 – Dec 19, 2026 · 405 commits to my public projects</title>
-<desc>Each bar represents one day. FullTake 202, LexiCue 122, Sonique 81</desc>
+<title>Nov 23 – Dec 20, 2026 · 389 commits to my public projects</title>
+<desc>Each bar represents one day. FullTake 202, LexiCue 106, Sonique 81</desc>
 <style>
 text { font: 14px -apple-system, system-ui, "Segoe UI", sans-serif }
 .heading { font-size: 17.5px; font-weight: 600 }
@@ -25,114 +25,114 @@ text { font: 14px -apple-system, system-ui, "Segoe UI", sans-serif }
 </style>
 <rect width="100%" height="220" rx="16" fill="#f3f7fd"/>
 <defs><g id="ring" fill="none" stroke-width="16">
-<path d="M2.46 -81.96 A82 82 0 0 1 3.10 81.94" stroke="#f08642"/>
-<path d="M-1.82 81.98 A82 82 0 0 1 -78.71 -22.99" stroke="#466fed"/>
-<path d="M-77.19 -27.67 A82 82 0 0 1 -2.46 -81.96" stroke="#10977e"/>
+<path d="M2.46 -81.96 A82 82 0 1 1 -7.46 81.66" stroke="#f08642"/>
+<path d="M-12.35 81.07 A82 82 0 0 1 -79.79 -18.89" stroke="#466fed"/>
+<path d="M-78.52 -23.64 A82 82 0 0 1 -2.46 -81.96" stroke="#10977e"/>
 </g>
 <symbol id="bars0" viewBox="0 0 280 36" preserveAspectRatio="none">
-<rect x="2" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-11-22 · 0</title></rect>
-<rect x="12" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-11-23 · 0</title></rect>
-<rect x="22" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-11-24 · 0</title></rect>
-<rect x="32" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-11-25 · 0</title></rect>
-<rect x="42" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-11-26 · 0</title></rect>
-<rect x="52" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-11-27 · 0</title></rect>
-<rect x="62" y="5.68" width="6" height="30.32" rx="3" fill="#f08642"><title>FullTake · 2026-11-28 · 32</title></rect>
-<rect x="72" y="23.68" width="6" height="12.32" rx="3" fill="#f08642"><title>FullTake · 2026-11-29 · 13</title></rect>
-<rect x="82" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-11-30 · 0</title></rect>
-<rect x="92" y="24.63" width="6" height="11.37" rx="3" fill="#f08642"><title>FullTake · 2026-12-01 · 12</title></rect>
-<rect x="102" y="1.89" width="6" height="34.11" rx="3" fill="#f08642"><title>FullTake · 2026-12-02 · 36</title></rect>
-<rect x="112" y="0.00" width="6" height="36.00" rx="3" fill="#f08642"><title>FullTake · 2026-12-03 · 38</title></rect>
-<rect x="122" y="27.47" width="6" height="8.53" rx="3" fill="#f08642"><title>FullTake · 2026-12-04 · 9</title></rect>
-<rect x="132" y="27.47" width="6" height="8.53" rx="3" fill="#f08642"><title>FullTake · 2026-12-05 · 9</title></rect>
-<rect x="142" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-12-06 · 0</title></rect>
-<rect x="152" y="8.53" width="6" height="27.47" rx="3" fill="#f08642"><title>FullTake · 2026-12-07 · 29</title></rect>
-<rect x="162" y="30.32" width="6" height="5.68" rx="3" fill="#f08642"><title>FullTake · 2026-12-08 · 6</title></rect>
-<rect x="172" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-12-09 · 0</title></rect>
-<rect x="182" y="18.95" width="6" height="17.05" rx="3" fill="#f08642"><title>FullTake · 2026-12-10 · 18</title></rect>
-<rect x="192" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-12-11 · 0</title></rect>
-<rect x="202" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-12-12 · 0</title></rect>
-<rect x="212" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-12-13 · 0</title></rect>
-<rect x="222" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-12-14 · 0</title></rect>
-<rect x="232" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-12-15 · 0</title></rect>
-<rect x="242" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-12-16 · 0</title></rect>
-<rect x="252" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-12-17 · 0</title></rect>
-<rect x="262" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-12-18 · 0</title></rect>
-<rect x="272" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-12-19 · 0</title></rect>
+<rect x="2" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-11-23 · 0</title></rect>
+<rect x="12" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-11-24 · 0</title></rect>
+<rect x="22" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-11-25 · 0</title></rect>
+<rect x="32" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-11-26 · 0</title></rect>
+<rect x="42" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-11-27 · 0</title></rect>
+<rect x="52" y="5.68" width="6" height="30.32" rx="3" fill="#f08642"><title>FullTake · 2026-11-28 · 32</title></rect>
+<rect x="62" y="23.68" width="6" height="12.32" rx="3" fill="#f08642"><title>FullTake · 2026-11-29 · 13</title></rect>
+<rect x="72" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-11-30 · 0</title></rect>
+<rect x="82" y="24.63" width="6" height="11.37" rx="3" fill="#f08642"><title>FullTake · 2026-12-01 · 12</title></rect>
+<rect x="92" y="1.89" width="6" height="34.11" rx="3" fill="#f08642"><title>FullTake · 2026-12-02 · 36</title></rect>
+<rect x="102" y="0.00" width="6" height="36.00" rx="3" fill="#f08642"><title>FullTake · 2026-12-03 · 38</title></rect>
+<rect x="112" y="27.47" width="6" height="8.53" rx="3" fill="#f08642"><title>FullTake · 2026-12-04 · 9</title></rect>
+<rect x="122" y="27.47" width="6" height="8.53" rx="3" fill="#f08642"><title>FullTake · 2026-12-05 · 9</title></rect>
+<rect x="132" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-12-06 · 0</title></rect>
+<rect x="142" y="8.53" width="6" height="27.47" rx="3" fill="#f08642"><title>FullTake · 2026-12-07 · 29</title></rect>
+<rect x="152" y="30.32" width="6" height="5.68" rx="3" fill="#f08642"><title>FullTake · 2026-12-08 · 6</title></rect>
+<rect x="162" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-12-09 · 0</title></rect>
+<rect x="172" y="18.95" width="6" height="17.05" rx="3" fill="#f08642"><title>FullTake · 2026-12-10 · 18</title></rect>
+<rect x="182" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-12-11 · 0</title></rect>
+<rect x="192" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-12-12 · 0</title></rect>
+<rect x="202" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-12-13 · 0</title></rect>
+<rect x="212" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-12-14 · 0</title></rect>
+<rect x="222" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-12-15 · 0</title></rect>
+<rect x="232" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-12-16 · 0</title></rect>
+<rect x="242" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-12-17 · 0</title></rect>
+<rect x="252" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-12-18 · 0</title></rect>
+<rect x="262" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-12-19 · 0</title></rect>
+<rect x="272" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>FullTake · 2026-12-20 · 0</title></rect>
 </symbol>
 <symbol id="bars1" viewBox="0 0 280 36" preserveAspectRatio="none">
-<rect x="2" y="20.84" width="6" height="15.16" rx="3" fill="#466fed"><title>LexiCue · 2026-11-22 · 16</title></rect>
-<rect x="12" y="33.16" width="6" height="2.84" rx="3" fill="#466fed"><title>LexiCue · 2026-11-23 · 3</title></rect>
-<rect x="22" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-11-24 · 0</title></rect>
-<rect x="32" y="18.95" width="6" height="17.05" rx="3" fill="#466fed"><title>LexiCue · 2026-11-25 · 18</title></rect>
-<rect x="42" y="21.79" width="6" height="14.21" rx="3" fill="#466fed"><title>LexiCue · 2026-11-26 · 15</title></rect>
-<rect x="52" y="22.74" width="6" height="13.26" rx="3" fill="#466fed"><title>LexiCue · 2026-11-27 · 14</title></rect>
-<rect x="62" y="34.00" width="6" height="2.00" rx="3" fill="#466fed"><title>LexiCue · 2026-11-28 · 2</title></rect>
-<rect x="72" y="32.21" width="6" height="3.79" rx="3" fill="#466fed"><title>LexiCue · 2026-11-29 · 4</title></rect>
-<rect x="82" y="12.32" width="6" height="23.68" rx="3" fill="#466fed"><title>LexiCue · 2026-11-30 · 25</title></rect>
-<rect x="92" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-01 · 0</title></rect>
-<rect x="102" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-02 · 0</title></rect>
-<rect x="112" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-03 · 0</title></rect>
-<rect x="122" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-04 · 0</title></rect>
-<rect x="132" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-05 · 0</title></rect>
-<rect x="142" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-06 · 0</title></rect>
-<rect x="152" y="34.00" width="6" height="2.00" rx="3" fill="#466fed"><title>LexiCue · 2026-12-07 · 1</title></rect>
-<rect x="162" y="18.95" width="6" height="17.05" rx="3" fill="#466fed"><title>LexiCue · 2026-12-08 · 18</title></rect>
-<rect x="172" y="30.32" width="6" height="5.68" rx="3" fill="#466fed"><title>LexiCue · 2026-12-09 · 6</title></rect>
-<rect x="182" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-10 · 0</title></rect>
-<rect x="192" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-11 · 0</title></rect>
-<rect x="202" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-12 · 0</title></rect>
-<rect x="212" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-13 · 0</title></rect>
-<rect x="222" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-14 · 0</title></rect>
-<rect x="232" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-15 · 0</title></rect>
-<rect x="242" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-16 · 0</title></rect>
-<rect x="252" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-17 · 0</title></rect>
-<rect x="262" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-18 · 0</title></rect>
-<rect x="272" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-19 · 0</title></rect>
+<rect x="2" y="33.16" width="6" height="2.84" rx="3" fill="#466fed"><title>LexiCue · 2026-11-23 · 3</title></rect>
+<rect x="12" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-11-24 · 0</title></rect>
+<rect x="22" y="18.95" width="6" height="17.05" rx="3" fill="#466fed"><title>LexiCue · 2026-11-25 · 18</title></rect>
+<rect x="32" y="21.79" width="6" height="14.21" rx="3" fill="#466fed"><title>LexiCue · 2026-11-26 · 15</title></rect>
+<rect x="42" y="22.74" width="6" height="13.26" rx="3" fill="#466fed"><title>LexiCue · 2026-11-27 · 14</title></rect>
+<rect x="52" y="34.00" width="6" height="2.00" rx="3" fill="#466fed"><title>LexiCue · 2026-11-28 · 2</title></rect>
+<rect x="62" y="32.21" width="6" height="3.79" rx="3" fill="#466fed"><title>LexiCue · 2026-11-29 · 4</title></rect>
+<rect x="72" y="12.32" width="6" height="23.68" rx="3" fill="#466fed"><title>LexiCue · 2026-11-30 · 25</title></rect>
+<rect x="82" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-01 · 0</title></rect>
+<rect x="92" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-02 · 0</title></rect>
+<rect x="102" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-03 · 0</title></rect>
+<rect x="112" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-04 · 0</title></rect>
+<rect x="122" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-05 · 0</title></rect>
+<rect x="132" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-06 · 0</title></rect>
+<rect x="142" y="34.00" width="6" height="2.00" rx="3" fill="#466fed"><title>LexiCue · 2026-12-07 · 1</title></rect>
+<rect x="152" y="18.95" width="6" height="17.05" rx="3" fill="#466fed"><title>LexiCue · 2026-12-08 · 18</title></rect>
+<rect x="162" y="30.32" width="6" height="5.68" rx="3" fill="#466fed"><title>LexiCue · 2026-12-09 · 6</title></rect>
+<rect x="172" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-10 · 0</title></rect>
+<rect x="182" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-11 · 0</title></rect>
+<rect x="192" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-12 · 0</title></rect>
+<rect x="202" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-13 · 0</title></rect>
+<rect x="212" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-14 · 0</title></rect>
+<rect x="222" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-15 · 0</title></rect>
+<rect x="232" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-16 · 0</title></rect>
+<rect x="242" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-17 · 0</title></rect>
+<rect x="252" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-18 · 0</title></rect>
+<rect x="262" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-19 · 0</title></rect>
+<rect x="272" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>LexiCue · 2026-12-20 · 0</title></rect>
 </symbol>
 <symbol id="bars2" viewBox="0 0 280 36" preserveAspectRatio="none">
-<rect x="2" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-11-22 · 0</title></rect>
-<rect x="12" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-11-23 · 0</title></rect>
-<rect x="22" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-11-24 · 0</title></rect>
-<rect x="32" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-11-25 · 0</title></rect>
-<rect x="42" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-11-26 · 0</title></rect>
-<rect x="52" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-11-27 · 0</title></rect>
-<rect x="62" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-11-28 · 0</title></rect>
-<rect x="72" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-11-29 · 0</title></rect>
-<rect x="82" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-11-30 · 0</title></rect>
-<rect x="92" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-01 · 0</title></rect>
-<rect x="102" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-02 · 0</title></rect>
-<rect x="112" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-03 · 0</title></rect>
-<rect x="122" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-04 · 0</title></rect>
-<rect x="132" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-05 · 0</title></rect>
-<rect x="142" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-06 · 0</title></rect>
-<rect x="152" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-07 · 0</title></rect>
-<rect x="162" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-08 · 0</title></rect>
-<rect x="172" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-09 · 0</title></rect>
-<rect x="182" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-10 · 0</title></rect>
-<rect x="192" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-11 · 0</title></rect>
-<rect x="202" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-12 · 0</title></rect>
-<rect x="212" y="1.89" width="6" height="34.11" rx="3" fill="#10977e"><title>Sonique · 2026-12-13 · 36</title></rect>
-<rect x="222" y="22.74" width="6" height="13.26" rx="3" fill="#10977e"><title>Sonique · 2026-12-14 · 14</title></rect>
-<rect x="232" y="13.26" width="6" height="22.74" rx="3" fill="#10977e"><title>Sonique · 2026-12-15 · 24</title></rect>
-<rect x="242" y="34.00" width="6" height="2.00" rx="3" fill="#10977e"><title>Sonique · 2026-12-16 · 1</title></rect>
-<rect x="252" y="30.32" width="6" height="5.68" rx="3" fill="#10977e"><title>Sonique · 2026-12-17 · 6</title></rect>
-<rect x="262" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-18 · 0</title></rect>
-<rect x="272" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-19 · 0</title></rect>
+<rect x="2" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-11-23 · 0</title></rect>
+<rect x="12" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-11-24 · 0</title></rect>
+<rect x="22" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-11-25 · 0</title></rect>
+<rect x="32" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-11-26 · 0</title></rect>
+<rect x="42" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-11-27 · 0</title></rect>
+<rect x="52" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-11-28 · 0</title></rect>
+<rect x="62" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-11-29 · 0</title></rect>
+<rect x="72" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-11-30 · 0</title></rect>
+<rect x="82" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-01 · 0</title></rect>
+<rect x="92" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-02 · 0</title></rect>
+<rect x="102" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-03 · 0</title></rect>
+<rect x="112" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-04 · 0</title></rect>
+<rect x="122" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-05 · 0</title></rect>
+<rect x="132" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-06 · 0</title></rect>
+<rect x="142" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-07 · 0</title></rect>
+<rect x="152" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-08 · 0</title></rect>
+<rect x="162" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-09 · 0</title></rect>
+<rect x="172" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-10 · 0</title></rect>
+<rect x="182" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-11 · 0</title></rect>
+<rect x="192" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-12 · 0</title></rect>
+<rect x="202" y="1.89" width="6" height="34.11" rx="3" fill="#10977e"><title>Sonique · 2026-12-13 · 36</title></rect>
+<rect x="212" y="22.74" width="6" height="13.26" rx="3" fill="#10977e"><title>Sonique · 2026-12-14 · 14</title></rect>
+<rect x="222" y="13.26" width="6" height="22.74" rx="3" fill="#10977e"><title>Sonique · 2026-12-15 · 24</title></rect>
+<rect x="232" y="34.00" width="6" height="2.00" rx="3" fill="#10977e"><title>Sonique · 2026-12-16 · 1</title></rect>
+<rect x="242" y="30.32" width="6" height="5.68" rx="3" fill="#10977e"><title>Sonique · 2026-12-17 · 6</title></rect>
+<rect x="252" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-18 · 0</title></rect>
+<rect x="262" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-19 · 0</title></rect>
+<rect x="272" y="34.00" width="6" height="2.00" rx="3" fill="#d3ddec"><title>Sonique · 2026-12-20 · 0</title></rect>
 </symbol>
 </defs>
 <g class="wide">
 <use class="donut" href="#ring" transform="translate(119 110) scale(1)"/>
 <text x="246" dx="0" y="34" text-anchor="start" fill="#15233d" class="heading">Public projects</text>
-<text x="100%" dx="-30" y="34" text-anchor="end" fill="#52647e" class="">Nov 22 – Dec 19, 2026</text>
-<text x="119" dx="0" y="106" text-anchor="middle" fill="#15233d" class="heading">405 commits</text>
-<text x="119" dx="0" y="129" text-anchor="middle" fill="#52647e" class="">22 active days</text>
+<text x="100%" dx="-30" y="34" text-anchor="end" fill="#52647e" class="">Nov 23 – Dec 20, 2026</text>
+<text x="119" dx="0" y="106" text-anchor="middle" fill="#15233d" class="heading">389 commits</text>
+<text x="119" dx="0" y="129" text-anchor="middle" fill="#52647e" class="">21 active days</text>
 <circle cx="251" cy="76" r="5" fill="#f08642"/>
 <text x="264" dx="0" y="81" text-anchor="start" fill="#15233d" class="value">FullTake</text>
 <text x="100%" dx="-30" y="81" text-anchor="end" fill="#15233d" class="value">202</text>
 <use href="#bars0" x="51%" y="60" width="40%" height="33"/>
 <circle cx="251" cy="129" r="5" fill="#466fed"/>
 <text x="264" dx="0" y="134" text-anchor="start" fill="#15233d" class="value">LexiCue</text>
-<text x="100%" dx="-30" y="134" text-anchor="end" fill="#15233d" class="value">122</text>
+<text x="100%" dx="-30" y="134" text-anchor="end" fill="#15233d" class="value">106</text>
 <use href="#bars1" x="51%" y="113" width="40%" height="33"/>
 <circle cx="251" cy="182" r="5" fill="#10977e"/>
 <text x="264" dx="0" y="187" text-anchor="start" fill="#15233d" class="value">Sonique</text>
@@ -142,16 +142,16 @@ text { font: 14px -apple-system, system-ui, "Segoe UI", sans-serif }
 <g class="regular">
 <use class="donut" href="#ring" transform="translate(99 126) scale(0.81)"/>
 <text x="22" dx="0" y="34" text-anchor="start" fill="#15233d" class="heading">Public projects</text>
-<text x="100%" dx="-22" y="34" text-anchor="end" fill="#52647e" class="">Nov 22 – Dec 19, 2026</text>
-<text x="99" dx="0" y="122" text-anchor="middle" fill="#15233d" class="value">405 commits</text>
-<text x="99" dx="0" y="145" text-anchor="middle" fill="#52647e" class="">22 active days</text>
+<text x="100%" dx="-22" y="34" text-anchor="end" fill="#52647e" class="">Nov 23 – Dec 20, 2026</text>
+<text x="99" dx="0" y="122" text-anchor="middle" fill="#15233d" class="value">389 commits</text>
+<text x="99" dx="0" y="145" text-anchor="middle" fill="#52647e" class="">21 active days</text>
 <circle cx="203" cy="76" r="5" fill="#f08642"/>
 <text x="216" dx="0" y="81" text-anchor="start" fill="#15233d" class="value">FullTake</text>
 <text x="100%" dx="-22" y="81" text-anchor="end" fill="#15233d" class="value">202</text>
 <use href="#bars0" x="62%" y="60" width="25%" height="33"/>
 <circle cx="203" cy="129" r="5" fill="#466fed"/>
 <text x="216" dx="0" y="134" text-anchor="start" fill="#15233d" class="value">LexiCue</text>
-<text x="100%" dx="-22" y="134" text-anchor="end" fill="#15233d" class="value">122</text>
+<text x="100%" dx="-22" y="134" text-anchor="end" fill="#15233d" class="value">106</text>
 <use href="#bars1" x="62%" y="113" width="25%" height="33"/>
 <circle cx="203" cy="182" r="5" fill="#10977e"/>
 <text x="216" dx="0" y="187" text-anchor="start" fill="#15233d" class="value">Sonique</text>
@@ -162,8 +162,8 @@ text { font: 14px -apple-system, system-ui, "Segoe UI", sans-serif }
 <use class="donut" href="#ring" transform="translate(43 45) scale(0.34)"/>
 <g class="summary">
 <text x="86" dx="0" y="29" text-anchor="start" fill="#15233d" class="heading">Public projects</text>
-<text x="86" dx="0" y="51" text-anchor="start" fill="#15233d" class="value">405 commits · 22 active days</text>
-<text x="86" dx="0" y="71" text-anchor="start" fill="#52647e" class="">Nov 22 – Dec 19, 2026</text>
+<text x="86" dx="0" y="51" text-anchor="start" fill="#15233d" class="value">389 commits · 21 active days</text>
+<text x="86" dx="0" y="71" text-anchor="start" fill="#52647e" class="">Nov 23 – Dec 20, 2026</text>
 </g>
 <circle cx="21" cy="106" r="5" fill="#f08642"/>
 <text x="34" dx="0" y="111" text-anchor="start" fill="#15233d" class="value">FullTake</text>
@@ -171,7 +171,7 @@ text { font: 14px -apple-system, system-ui, "Segoe UI", sans-serif }
 <use href="#bars0" x="40%" y="92" width="42%" height="28"/>
 <circle cx="21" cy="147" r="5" fill="#466fed"/>
 <text x="34" dx="0" y="152" text-anchor="start" fill="#15233d" class="value">LexiCue</text>
-<text x="100%" dx="-16" y="152" text-anchor="end" fill="#15233d" class="value">122</text>
+<text x="100%" dx="-16" y="152" text-anchor="end" fill="#15233d" class="value">106</text>
 <use href="#bars1" x="40%" y="133" width="42%" height="28"/>
 <circle cx="21" cy="188" r="5" fill="#10977e"/>
 <text x="34" dx="0" y="193" text-anchor="start" fill="#15233d" class="value">Sonique</text>
